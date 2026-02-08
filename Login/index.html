@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nebula OS - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="overlay"></div>
+    <main class="login-container">
+        <header class="system-header">
+            <div class="logo"></div>
+            <h1>SPACE<span>OS</span></h1>
+            <p>AUTENTICAÇÃO DE TRIPULANTE</p>
+        </header>
+
+        <form id="loginForm">
+            <div class="input-group">
+                <label for="username">ID DA TRIPULAÇÃO</label>
+                <input type="text" id="username" placeholder="Ex: CAPITAO_SOLAR" required autofocus>
+            </div>
+
+            <div class="input-group">
+                <label for="password">CÓDIGO DE ACESSO</label>
+                <input type="password" id="password" placeholder="••••••••" required>
+            </div>
+
+            <button type="submit" id="loginBtn">INICIAR SEQUÊNCIA</button>
+        </form>
+
+        <div id="feedback" class="feedback-message"></div>
+        
+        <footer class="system-footer">
+            <small>CONEXÃO LOCAL CRIPTOGRAFADA [AES-256]</small>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
